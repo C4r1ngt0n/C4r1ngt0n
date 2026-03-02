@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @C4r1ngt0n
-- 👀 I’m interested in FrontEndDev
-- 🌱 I’m currently learning JavaScript
+- 👀 I’m interested in VibeCoding 
+- 🌱 I’m currently learning JavaScript, PHP
 
 <!---
 C4r1ngt0n/C4r1ngt0n is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
